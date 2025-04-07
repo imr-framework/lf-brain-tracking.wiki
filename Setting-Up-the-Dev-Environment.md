@@ -16,3 +16,13 @@
 - [ ] GitHub copilot
 - [ ] GitHub Actions 
 - [ ] Link GitHub Issues
+4. Clone the correct branch - high_school_projects in the terminal using the command below
+`git clone --branch high_school_projects https://github.com/imr-framework/lf-brain-tracking.git`
+5. Create a virtual environment for the project - Cmd + Shift + P, select "Python: Create Environment ..."
+6. Select the appropriate requirements. txt
+7. If you have issues with TensorFlow, then uninstall protobuf and tensorflow \
+<code> pip uninstall protobuf <code>
+<code> pip uninstall tensorflow <code>
+
+8. Install tensorflow and cuda together \
+<code> pip install tensorflow[and-cuda]==2.13.0 <code>

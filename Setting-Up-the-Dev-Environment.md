@@ -26,3 +26,7 @@
 
 8. Install tensorflow and cuda together \
 <code> pip install tensorflow[and-cuda]==2.13.0 <code>
+
+9. Add/Clone the LFSim repo.
+
+10. Download QTAB data and LFSim noise data and add it in appropriate places as per the main script <code> test_zssr.py<code>

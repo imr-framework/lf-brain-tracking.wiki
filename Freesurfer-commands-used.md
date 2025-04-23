@@ -1,0 +1,1 @@
+## This page details the FreeSurfer commands used in the project

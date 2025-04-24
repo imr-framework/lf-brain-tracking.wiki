@@ -8,6 +8,8 @@
 
 5. Shocher, A., Cohen, N. and Irani, M., 2018. “zero-shot” super-resolution using deep internal learning. In Proceedings of the IEEE conference on computer vision and pattern recognition (pp. 3118-3126). [Article](https://arxiv.org/abs/1712.06087)
 
+6. Poojar, P., Oiye, I.E., Aggarwal, K., Jimeno, M.M., Vaughan, J.T. and Geethanath, S., 2024. Repeatability of image quality in very low‐field MRI. NMR in Biomedicine, 37(10), p.e5198.  [Article](https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/full/10.1002/nbm.5198)
+
 ## Suggested tutorials:
 1. Virtual Scanner Games [Heroku](https://vs-tabletop-713f97371131.herokuapp.com/)
 

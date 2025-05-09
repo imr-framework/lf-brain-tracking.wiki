@@ -10,6 +10,14 @@
 
 6. Poojar, P., Oiye, I.E., Aggarwal, K., Jimeno, M.M., Vaughan, J.T. and Geethanath, S., 2024. Repeatability of image quality in very low‐field MRI. NMR in Biomedicine, 37(10), p.e5198.  [Article](https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/full/10.1002/nbm.5198)
 
+## Super Resolution Reconstruction
+
+1. 102. Deoni SCL, O'Muircheartaigh J, Ljungberg E, Huentelman M, Williams SCR. Simultaneous high-resolution T2-weighted imaging and quantitative T2 mapping at low magnetic field strengths using a multiple TE and multi-orientation acquisition approach. Magn Reson Med. 2022;88(3):1273-1281. doi:10.1002/mrm.29273
+2. [27] de Leeuw Den Bouter M, Ippolito G, O’Reilly T, Remis R, Van Gijzen M, Webb A. Deep learning-based single image super-resolution for low-field MR brain images. Scientific Reports. 2022;12(1):6362. (Cited on pages 4, 9, 10, 15, and 16).
+3. 112. Iglesias JE, Schleicher R, Laguna S, et al. Quantitative brain morphometry of portable low-field-strength MRI using super-resolution machine learning. Radiology. 2023;306(3). doi:10.1148/radiol.220522
+4. Iglesias JE, Billot B, Balbastre Y, et al. Joint super-resolution and synthesis of 1 mm isotropic MP-RAGE volumes from clinical MRI exams with scans of different orientation, resolution and contrast. Neuroimage. 2021;237(April):118206. doi: 10.1016/j.neuroimage.2021.118206
+5.
+
 ## Suggested tutorials:
 1. Virtual Scanner Games [Heroku](https://vs-tabletop-713f97371131.herokuapp.com/)
 

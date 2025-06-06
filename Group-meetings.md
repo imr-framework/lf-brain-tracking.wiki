@@ -9,10 +9,14 @@
 * Compare volume changes in brain structures between sessions and across 10 subjects 
 * Statistical analysis 
 
+### Gabriel
+* Send in the word document - planner 
+* Noise addition experiment - initial output
 
 
-###
-* SG - Skeleton for the SPIE paper  
+### SG
+*  Skeleton for the SPIE paper  
+*  Feedback on Gabriel's word document
 
 
 ## Meeting 1 - 05/29 

@@ -1,3 +1,20 @@
+## Meeting 2 - 06/06
+* Attendees:
+
+### Niyathi 
+* Subjects 1 to 11 
+* Subject 4 - session 1: T2w file missing 
+* Push code to high_school_projects branch
+* Update the wiki of the FreeSurfer commands
+* Compare volume changes in brain structures between sessions and across 10 subjects 
+* Statistical analysis 
+
+
+
+###
+* SG - Skeleton for the SPIE paper  
+
+
 ## Meeting 1 - 05/29 
 
 ### Niyathi  

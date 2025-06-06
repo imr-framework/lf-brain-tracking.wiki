@@ -1,5 +1,5 @@
 ## Meeting 2 - 06/06
-* Attendees:
+* Attendees: Niyathi, Gabriel, Ajay, Sairam
 
 ### Niyathi 
 * Subjects 1 to 11 

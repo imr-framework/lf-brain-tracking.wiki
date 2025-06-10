@@ -12,8 +12,8 @@ Reload shell:
 source ~/.zshrc  # or ~/.bash_profile depending on shell
 
 Check variables:
-echo $FREESURFER_HOME
-echo $SUBJECTS_DIR
+* echo $FREESURFER_HOME
+* echo $SUBJECTS_DIR
  
 ### Clinical Pipeline Command
 recon-all-clinical

@@ -7,6 +7,7 @@ Reference for FreeSurfer commands used in the MRI processing workflow that inclu
 export FREESURFER_HOME=/Applications/freesurfer/8.0.0
 source $FREESURFER_HOME/SetUpFreeSurfer.sh
 export SUBJECTS_DIR=$FREESURFER_HOME/subjects
+
 Reload shell:
 source ~/.zshrc  # or ~/.bash_profile depending on shell
 Check variables:

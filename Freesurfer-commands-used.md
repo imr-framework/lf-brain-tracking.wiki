@@ -40,6 +40,7 @@ Output naming convention:
 freeview -v \
   $SUBJECTS_DIR/sub-0001.tp1/mri/brain.mgz \
   $SUBJECTS_DIR/sub-0001.tp1/mri/aseg.mgz:colormap=lut:opacity=0.4
+
 Optional overlays:
   $SUBJECTS_DIR/sub-0001.tp1/mri/wm.mgz \
   $SUBJECTS_DIR/sub-0001.tp1/mri/aparc+aseg.mgz:colormap=lut:opacity=0.3
@@ -48,8 +49,10 @@ Optional overlays:
 Kill frozen task:
 ps aux | grep recon-all-clinical
 kill -9 <PID>
+
 Threads available:
 sysctl -n hw.logicalcpu
+
 Change permissions:
 chmod -R u+w /path/to/Processed
  

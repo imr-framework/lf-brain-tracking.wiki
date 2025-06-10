@@ -30,3 +30,5 @@
 9. Add/Clone the LFSim repo.
 
 10. Download QTAB data and LFSim noise data and add it in appropriate places as per the main script <code> test_zssr.py<code>
+
+## Niyathi - Set-Up

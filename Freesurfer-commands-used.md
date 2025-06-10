@@ -32,6 +32,7 @@ These functions are typically called inside a Python workflow but mentioned here
 * low_field_simulator(...)
 * do_zssr_recon_slices(...)
 * make_nifti(...)
+
 Output naming convention:
 *_zssr_noise_True.nii.gz
  

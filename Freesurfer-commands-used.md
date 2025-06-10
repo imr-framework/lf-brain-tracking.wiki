@@ -47,7 +47,9 @@ Optional overlays:
  
 ### Terminal & Debug Utilities
 Kill frozen task:
+
 ps aux | grep recon-all-clinical
+
 kill -9 <PID>
 
 Threads available:

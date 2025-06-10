@@ -26,9 +26,9 @@ export TF_ENABLE_ONEDNN_OPTS=0
  
 ### ZSSR Processing Commands (within script)
 These functions are typically called inside a Python workflow but mentioned here for reference:
-•	low_field_simulator(...)
-•	do_zssr_recon_slices(...)
-•	make_nifti(...)
+* low_field_simulator(...)
+* do_zssr_recon_slices(...)
+* make_nifti(...)
 Output naming convention:
 *_zssr_noise_True.nii.gz
  

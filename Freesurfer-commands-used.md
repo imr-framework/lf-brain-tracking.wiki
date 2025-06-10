@@ -10,6 +10,7 @@ export SUBJECTS_DIR=$FREESURFER_HOME/subjects
 
 Reload shell:
 source ~/.zshrc  # or ~/.bash_profile depending on shell
+
 Check variables:
 echo $FREESURFER_HOME
 echo $SUBJECTS_DIR

@@ -60,6 +60,9 @@ chmod -R u+w /path/to/Processed
  
 ### Post-processing Volume Comparison (synthseg.vol.csv)
 Scripts will generate statistics in:
+
 $SUBJECTS_DIR/<subject>/stats/synthseg.vol.csv
+
 Use Python, Excel, or R to compare: - Gray/White Matter - CSF, Amygdala, Hippocampus, etc.
+
 Join with ZSSR vs Regular outputs to produce comparative charts.

@@ -22,9 +22,10 @@ recon-all-clinical.sh \
   subject_id.tp1 \
   <num_threads> \
   /path/to/output/folder
+
 Environment variables to prevent hangs:
-export CUDA_VISIBLE_DEVICES="-1"
-export TF_ENABLE_ONEDNN_OPTS=0
+* export CUDA_VISIBLE_DEVICES="-1"
+* export TF_ENABLE_ONEDNN_OPTS=0
  
 ### ZSSR Processing Commands (within script)
 These functions are typically called inside a Python workflow but mentioned here for reference:

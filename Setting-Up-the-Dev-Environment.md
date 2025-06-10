@@ -42,60 +42,89 @@ source $FREESURFER_HOME/SetUpFreeSurfer.sh
 export SUBJECTS_DIR=$FREESURFER_HOME/subjects
 4.	Reload the terminal:
 source ~/.zshrc  # or source ~/.bash_profile
+
 Fix Environment Errors
-•	If you see FREESURFER_HOME must be defined or freeview: command not found, your terminal session hasn’t sourced FreeSurfer properly.
-•	Validate with: echo $FREESURFER_HOME
+* If you see FREESURFER_HOME must be defined or freeview: command not found, your terminal session hasn’t sourced FreeSurfer properly.
+* Validate with: echo $FREESURFER_HOME
  
 ### 2. Download QTAB Data
 To obtain and prepare QTAB data for processing:
 1.	Visit the QTAB dataset repository or request access through your lab administrator or the QTAB project lead.
 2.	Once data is downloaded, organize it following BIDS structure:
+
 Data/
+  
   sub-0001/
+    
     ses-01/anat/
+      
       sub-0001_ses-01_T2w.nii.gz
+    
     ses-02/anat/
+      
       sub-0001_ses-02_T2w.nii.gz
+
 3.	Place this structure inside your working directory, e.g.,:
 /Users/yourname/Documents/JHU/Data/
+
 Ensure .nii.gz files are valid and accessible before processing.
  
 ### 3. Using recon-all-clinical (SynthSeg + SynthSR Enhanced Pipeline)
 The recon-all-clinical.sh script is a wrapper around FreeSurfer’s pipeline that integrates SynthSeg and SynthSR to enhance anatomical segmentation and image resolution using deep learning models.
+
 Prerequisites:
-•	A T1w or high-quality T2w image (optionally ZSSR-enhanced)
-•	recon-all-clinical.sh script located and executable
+* A T1w or high-quality T2w image (optionally ZSSR-enhanced)
+* recon-all-clinical.sh script located and executable
+
 Example Directory Structure:
+
 Documents/JHU/Processed/
+  
   sub-0001/ses-01/anat/
+    
     sub-0001_ses-01_T2w.nii.gz
+
 Run recon-all-clinical:
+
 recon-all-clinical.sh \
+  
   /Users/niyathigirish/Documents/JHU/Processed/sub-0001/ses-01/anat/sub-0001_ses-01_T2w.nii.gz \
+  
   sub-0001.tp1 \
   1 \
+  
   /Users/niyathigirish/Documents/JHU/Processed/sub-0001/ses-01
-•	Arg1: path to input image
-•	Arg2: FreeSurfer subject ID
-•	Arg3: Number of threads (use based on your CPU)
-•	Arg4: Output directory
+* Arg1: path to input image
+* Arg2: FreeSurfer subject ID
+* Arg3: Number of threads (use based on your CPU)
+* Arg4: Output directory
+
 **WILL COMMIT THE CODE TO BATCH RUN RECON-ALL-CLINICAL AND UPDATE THIS SECTION**
  
-Troubleshooting recon-all-clinical
+### Troubleshooting recon-all-clinical
 Freezing after SynthSeg/SynthSR?
-•	TensorFlow on macOS M1/M2/M4 uses Metal, which can cause silent hangs.
+* TensorFlow on macOS M1/M2/M4 uses Metal, which can cause silent hangs.
+
 Fix: Force CPU execution
+
 Add to your terminal session before running:
-export CUDA_VISIBLE_DEVICES="-1"
-export TF_ENABLE_ONEDNN_OPTS=0
+* export CUDA_VISIBLE_DEVICES="-1"
+* export TF_ENABLE_ONEDNN_OPTS=0
+
 This disables GPU usage and avoids TensorFlow/Metal hangs.
+
 Disk Permissions
+
 If you get errors like:
-mkdir: Permission denied
-ERROR: cannot find sub-0001.tp1
+* mkdir: Permission denied
+* ERROR: cannot find sub-0001.tp1
+
 Use:
+
 chmod -R u+w /path/to/Processed
+
 Or run with elevated rights if absolutely necessary:
+
 sudo recon-all-clinical.sh ...
  
 ### 4. QTAB ZSSR Enhancement Pipeline
@@ -104,24 +133,28 @@ Script Behavior:
 2.	Downsample using low-field simulation
 3.	Apply ZSSR model slice-wise
 4.	Output new file: *_zssr_noise_True.nii.gz
+
 Output Example:
+
 sub-0001/ses-01/anat/sub-0001_ses-01_T2w_zssr_noise_True.nii.gz
  
 ### 5. Viewing FreeSurfer Results in Freeview
 Freeview Command:
+
 freeview -v \
-  $SUBJECTS_DIR/sub-0001.tp1/mri/brain.mgz \
-  $SUBJECTS_DIR/sub-0001.tp1/mri/aseg.mgz:colormap=lut:opacity=0.4
+  * $SUBJECTS_DIR/sub-0001.tp1/mri/brain.mgz \
+  * $SUBJECTS_DIR/sub-0001.tp1/mri/aseg.mgz:colormap=lut:opacity=0.4
 
 Use this to visualize segmented brain regions overlaid on the anatomical scan.
  
 ### 6. Common Issues and Fixes
-Error Message	Fix
-freeview not found	Run source $FREESURFER_HOME/SetUpFreeSurfer.sh
-FOV > 256	Not fatal — ignore unless recon fails
-MRInormFindControlPoints failed	Use better quality input or SynthSR pre-processed input
-recon-all-clinical not found	Add script directory to your PATH
-Hanging during TensorFlow step	Disable GPU as shown above
+
+Error Message + Fix
+* freeview not found + Run source $FREESURFER_HOME/SetUpFreeSurfer.sh
+* FOV > 256 + Not fatal — ignore unless recon fails
+* MRInormFindControlPoints failed + Use better quality input or SynthSR pre-processed input
+* recon-all-clinical not found + Add script directory to your PATH
+* Hanging during TensorFlow step + Disable GPU as shown above
  
 ### 7. Comparing synthseg.vol.csv
 * Use Python or a spreadsheet to compare output volumes from FreeSurfer’s synthseg.vol.csv **WILL CREATE A CODE AND UPDATE THIS SECTION**

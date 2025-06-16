@@ -2,6 +2,11 @@
 * Attendees:
 
 ### Niyathi
+1. Backticks for code
+2. Screenshots for users
+3. Classes instead of just function definitions
+4. Find 10 subjects that do have both sessions
+5. Per subject changes and understand plot
 
 ### Gabriel
 

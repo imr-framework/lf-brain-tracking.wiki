@@ -6,6 +6,7 @@
 ### Gabriel
 
 ### Ajay
+1. Extend from the slice direction to the other two dimensions; SG to help out 
 
 ### SG
 1. [SPIE outline draft](https://livejohnshopkins-my.sharepoint.com/my?id=%2Fpersonal%2Fsgeetha1%5Fjh%5Fedu%2FDocuments%2FDocuments%2FPublications%2FWIP%2FSPIE%5FMedical%5FImaging%5F2026&noAuthRedirect=1)

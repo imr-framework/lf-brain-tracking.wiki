@@ -6,7 +6,7 @@
 2. Screenshots for users
 3. Classes instead of just function definitions
 4. Find 10 subjects that do have both sessions
-5. Per subject changes and understand plot
+5. Per subject changes and understand plot - change to bar graph or single plot with marker 
 
 ### Gabriel
 

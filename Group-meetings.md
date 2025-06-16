@@ -1,3 +1,17 @@
+## Meeting 3 - 06/16
+* Attendees:
+
+### Niyathi
+
+### Gabriel
+
+### Ajay
+
+### SG
+1. [SPIE outline draft](https://livejohnshopkins-my.sharepoint.com/my?id=%2Fpersonal%2Fsgeetha1%5Fjh%5Fedu%2FDocuments%2FDocuments%2FPublications%2FWIP%2FSPIE%5FMedical%5FImaging%5F2026&noAuthRedirect=1)
+2. Gabriel report - did not get it  
+
+
 ## Meeting 2 - 06/06
 * Attendees: Niyathi, Gabriel, Ajay, Sairam
 

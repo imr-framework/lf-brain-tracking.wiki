@@ -51,13 +51,13 @@ Output naming convention:
   
   `$SUBJECTS_DIR/sub-0001.tp1/mri/aseg.mgz:colormap=lut:opacity=0.4`
 
-<img width="566" alt="image" src="https://github.com/user-attachments/assets/1d17b9be-3f89-4780-b68a-9d8f30c7b993" />
-
 Optional overlays:
   
   `$SUBJECTS_DIR/sub-0001.tp1/mri/wm.mgz \`
   
   `$SUBJECTS_DIR/sub-0001.tp1/mri/aparc+aseg.mgz:colormap=lut:opacity=0.3`
+
+<img width="566" alt="image" src="https://github.com/user-attachments/assets/1d17b9be-3f89-4780-b68a-9d8f30c7b993" />
  
 ### Terminal & Debug Utilities
 Kill frozen task:

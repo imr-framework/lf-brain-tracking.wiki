@@ -17,6 +17,8 @@ Check variables:
 
 `echo $FREESURFER_HOME`
 
+<img width="537" alt="image" src="https://github.com/user-attachments/assets/f04148a5-074d-45c8-a691-447ff32ad327" />
+
 `echo $SUBJECTS_DIR`
  
 ### Clinical Pipeline Command
@@ -62,14 +64,20 @@ Kill frozen task:
 
 `ps aux | grep recon-all-clinical`
 
+<img width="570" alt="image" src="https://github.com/user-attachments/assets/f5c74371-b68f-494a-8379-32d81bc20a02" />
+
 `kill -9 <PID>`
 
 Threads available:
 `sysctl -n hw.logicalcpu`
 
+<img width="457" alt="image" src="https://github.com/user-attachments/assets/376eb972-bcec-4406-bad3-b50ac11f55a4" />
+
 Change permissions:
 `chmod -R u+w /path/to/Processed`
  
+<img width="510" alt="image" src="https://github.com/user-attachments/assets/8d5f6dce-2e33-4024-a2ee-b7afeac7148b" />
+
 ### Post-processing Volume Comparison (synthseg.vol.csv)
 Scripts will generate statistics in:
 

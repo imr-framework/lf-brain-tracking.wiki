@@ -9,6 +9,8 @@ Reference for FreeSurfer commands used in the MRI processing workflow that inclu
 `source $FREESURFER_HOME/SetUpFreeSurfer.sh`
 
 `export SUBJECTS_DIR=$FREESURFER_HOME/subjects`
+ 
+<img width="570" alt="image" src="https://github.com/user-attachments/assets/5b1c4c22-ddca-4c27-9b83-58ed362c6275" />
 
 Reload shell:
 `source ~/.zshrc  #` or `~/.bash_profile depending on shell`

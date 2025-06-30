@@ -36,6 +36,8 @@ Environment variables to prevent hangs:
 `export CUDA_VISIBLE_DEVICES="-1"`
 
 `export TF_ENABLE_ONEDNN_OPTS=0`
+
+<img width="511" alt="image" src="https://github.com/user-attachments/assets/9b0f7829-f953-48ab-a232-d8f70f2bcf86" />
  
 ### ZSSR Processing Commands (within script)
 These functions are typically called inside a Python workflow but mentioned here for reference:

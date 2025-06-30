@@ -11,7 +11,7 @@ Reference for FreeSurfer commands used in the MRI processing workflow that inclu
 `export SUBJECTS_DIR=$FREESURFER_HOME/subjects`
 
 Reload shell:
-`source ~/.zshrc  # or ~/.bash_profile depending on shell`
+`source ~/.zshrc  #` or `~/.bash_profile depending on shell`
 
 Check variables:
 

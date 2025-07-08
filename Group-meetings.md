@@ -1,3 +1,23 @@
+## Meeting 4 - 07/08
+* Attendees:
+
+### Niyathi:
+1. Screenshots including freeview and up to Excel sheet outputs
+2. Refactor all code - to all classes - three more scripts remaining
+3. Datasets: Ten with complete data; factor = [1. 1. 2.] and [1. 1. 4]
+4. Two methods, Two timepoints, Multiple brain regions, Two resolution factors
+5. SPIE paper first draft for SG and AS to look at - 07/15 - prefinal draft 
+
+### Gabriel
+1. Noise level - [1 1 2]
+
+### Sairam
+1. Meaningful visualizations for Niyathi and Gabriel
+
+### Ajay 
+1. SPIE paper - sections assigned 
+2. Niyathi - references 
+
 ## Meeting 3 - 06/16
 * Attendees:
 

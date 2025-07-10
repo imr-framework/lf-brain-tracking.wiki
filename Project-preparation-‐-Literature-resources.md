@@ -18,7 +18,7 @@
 4. Iglesias JE, Billot B, Balbastre Y, et al. Joint super-resolution and synthesis of 1 mm isotropic MP-RAGE volumes from clinical MRI exams with scans of different orientation, resolution and contrast. Neuroimage. 2021;237(April):118206. doi: 10.1016/j.neuroimage.2021.118206
 
 ## EMI 
-1. Liu, Y., Leong, A.T., Zhao, Y., Xiao, L., Mak, H.K., Tsang, A.C.O., Lau, G.K., Leung, G.K. and Wu, E.X., 2021. A low-cost and shielding-free ultra-low-field brain MRI scanner. Nature communications, 12(1), p.7238.
+1. Liu, Y., Leong, A.T., Zhao, Y., Xiao, L., Mak, H.K., Tsang, A.C.O., Lau, G.K., Leung, G.K. and Wu, E.X., 2021. A low-cost and shielding-free ultra-low-field brain MRI scanner. Nature communications, 12(1), p.7238. [Article](https://www.nature.com/articles/s41467-021-27317-1)
 
 ## Suggested tutorials:
 1. Virtual Scanner Games [Heroku](https://vs-tabletop-713f97371131.herokuapp.com/)

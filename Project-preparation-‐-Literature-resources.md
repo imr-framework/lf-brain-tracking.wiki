@@ -17,6 +17,9 @@
 3. Iglesias JE, Schleicher R, Laguna S, et al. Quantitative brain morphometry of portable low-field-strength MRI using super-resolution machine learning. Radiology. 2023;306(3). doi:10.1148/radiol.220522
 4. Iglesias JE, Billot B, Balbastre Y, et al. Joint super-resolution and synthesis of 1 mm isotropic MP-RAGE volumes from clinical MRI exams with scans of different orientation, resolution and contrast. Neuroimage. 2021;237(April):118206. doi: 10.1016/j.neuroimage.2021.118206
 
+## EMI 
+1. Liu, Y., Leong, A.T., Zhao, Y., Xiao, L., Mak, H.K., Tsang, A.C.O., Lau, G.K., Leung, G.K. and Wu, E.X., 2021. A low-cost and shielding-free ultra-low-field brain MRI scanner. Nature communications, 12(1), p.7238.
+
 ## Suggested tutorials:
 1. Virtual Scanner Games [Heroku](https://vs-tabletop-713f97371131.herokuapp.com/)
 
